@@ -1,0 +1,22 @@
+# Tiozão de Mochila — regras de rastreamento
+# O acesso de busca é permitido. OAI-SearchBot pode rastrear para descoberta no ChatGPT Search.
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://tiozao.evertonlima.net/sitemap.xml
